@@ -1,0 +1,509 @@
+[2026-08-23 14:31:13] TO: acctuse9@gmail.com | SUBJECT: Password Reset Request - Vision Code B
+
+            <!DOCTYPE html>
+            <html>
+            <head>
+                <meta charset="UTF-8">
+                <title>Password Reset Request</title>
+            </head>
+            <body style="font-family: Arial, sans-serif; background-color: #f4f6f9; margin: 0; padding: 20px; color: #333333;">
+                <table width="100%" border="0" cellspacing="0" cellpadding="0" style="max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+                    <tr style="background-color: #2b5aed; color: #ffffff;">
+                        <td style="padding: 24px 30px; text-align: center;">
+                            <h1 style="margin: 0; font-size: 24px; font-weight: bold;">Vision Code B Command Center</h1>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 30px;">
+                            <h2 style="margin-top: 0; font-size: 20px; color: #1e293b;">Password Reset Request</h2>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                We received a request to reset the password for your account associated with <strong>acctuse9@gmail.com</strong>.
+                            </p>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                Click the button below to choose a new password. This link will expire in <strong>60 minutes</strong>.
+                            </p>
+                            <div style="text-align: center; margin: 30px 0;">
+                                <a href="http://localhost/visionartinfotech/03082026/dashboard/auth/reset_password.php?token=918d9f1c27377354e35d5192ea589a5299a1e41bf9c5a146510635b3e8ed8a8e" style="background-color: #2b5aed; color: #ffffff; padding: 12px 28px; text-decoration: none; font-size: 16px; font-weight: bold; border-radius: 6px; display: inline-block;">Reset Password</a>
+                            </div>
+                            <p style="font-size: 13px; line-height: 1.5; color: #64748b;">
+                                If the button above does not work, copy and paste this URL into your browser:<br>
+                                <a href="http://localhost/visionartinfotech/03082026/dashboard/auth/reset_password.php?token=918d9f1c27377354e35d5192ea589a5299a1e41bf9c5a146510635b3e8ed8a8e" style="color: #2b5aed; word-break: break-all;">http://localhost/visionartinfotech/03082026/dashboard/auth/reset_password.php?token=918d9f1c27377354e35d5192ea589a5299a1e41bf9c5a146510635b3e8ed8a8e</a>
+                            </p>
+                            <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 25px 0;">
+                            <p style="font-size: 12px; color: #94a3b8; margin-bottom: 0;">
+                                If you did not request a password reset, you can safely ignore this email. Your password will remain unchanged.
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+            </body>
+            </html>
+--------------------------------------------------------------------------------
+[2026-08-23 14:34:39] TO: acctuse9@gmail.com | SUBJECT: Password Reset Request - Vision Code B
+
+            <!DOCTYPE html>
+            <html>
+            <head>
+                <meta charset="UTF-8">
+                <title>Password Reset Request</title>
+            </head>
+            <body style="font-family: Arial, sans-serif; background-color: #f4f6f9; margin: 0; padding: 20px; color: #333333;">
+                <table width="100%" border="0" cellspacing="0" cellpadding="0" style="max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+                    <tr style="background-color: #2b5aed; color: #ffffff;">
+                        <td style="padding: 24px 30px; text-align: center;">
+                            <h1 style="margin: 0; font-size: 24px; font-weight: bold;">Vision Code B Command Center</h1>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 30px;">
+                            <h2 style="margin-top: 0; font-size: 20px; color: #1e293b;">Password Reset Request</h2>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                We received a request to reset the password for your account associated with <strong>acctuse9@gmail.com</strong>.
+                            </p>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                Click the button below to choose a new password. This link will expire in <strong>60 minutes</strong>.
+                            </p>
+                            <div style="text-align: center; margin: 30px 0;">
+                                <a href="http://localhost/visionartinfotech/03082026/dashboard/auth/reset_password.php?token=da6705a7983ffe3c077109a31c6ef90bcb6178488e269c78587176b7f21dca2c" style="background-color: #2b5aed; color: #ffffff; padding: 12px 28px; text-decoration: none; font-size: 16px; font-weight: bold; border-radius: 6px; display: inline-block;">Reset Password</a>
+                            </div>
+                            <p style="font-size: 13px; line-height: 1.5; color: #64748b;">
+                                If the button above does not work, copy and paste this URL into your browser:<br>
+                                <a href="http://localhost/visionartinfotech/03082026/dashboard/auth/reset_password.php?token=da6705a7983ffe3c077109a31c6ef90bcb6178488e269c78587176b7f21dca2c" style="color: #2b5aed; word-break: break-all;">http://localhost/visionartinfotech/03082026/dashboard/auth/reset_password.php?token=da6705a7983ffe3c077109a31c6ef90bcb6178488e269c78587176b7f21dca2c</a>
+                            </p>
+                            <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 25px 0;">
+                            <p style="font-size: 12px; color: #94a3b8; margin-bottom: 0;">
+                                If you did not request a password reset, you can safely ignore this email. Your password will remain unchanged.
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+            </body>
+            </html>
+--------------------------------------------------------------------------------
+[2026-08-23 14:41:47] TO: acctuse9@gmail.com | SUBJECT: Password Reset Request - Vision Code B
+
+            <!DOCTYPE html>
+            <html>
+            <head>
+                <meta charset="UTF-8">
+                <title>Password Reset Request</title>
+            </head>
+            <body style="font-family: Arial, sans-serif; background-color: #f4f6f9; margin: 0; padding: 20px; color: #333333;">
+                <table width="100%" border="0" cellspacing="0" cellpadding="0" style="max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+                    <tr style="background-color: #2b5aed; color: #ffffff;">
+                        <td style="padding: 24px 30px; text-align: center;">
+                            <h1 style="margin: 0; font-size: 24px; font-weight: bold;">Vision Code B Command Center</h1>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 30px;">
+                            <h2 style="margin-top: 0; font-size: 20px; color: #1e293b;">Password Reset Request</h2>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                We received a request to reset the password for your account associated with <strong>acctuse9@gmail.com</strong>.
+                            </p>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                Click the button below to choose a new password. This link will expire in <strong>60 minutes</strong>.
+                            </p>
+                            <div style="text-align: center; margin: 30px 0;">
+                                <a href="http://localhost/visionartinfotech/03082026/dashboard/auth/reset_password.php?token=55d14e6e0e512b19e9a051833efccf2c72d5f9e3b8ee6895fa008715e19fe502" style="background-color: #2b5aed; color: #ffffff; padding: 12px 28px; text-decoration: none; font-size: 16px; font-weight: bold; border-radius: 6px; display: inline-block;">Reset Password</a>
+                            </div>
+                            <p style="font-size: 13px; line-height: 1.5; color: #64748b;">
+                                If the button above does not work, copy and paste this URL into your browser:<br>
+                                <a href="http://localhost/visionartinfotech/03082026/dashboard/auth/reset_password.php?token=55d14e6e0e512b19e9a051833efccf2c72d5f9e3b8ee6895fa008715e19fe502" style="color: #2b5aed; word-break: break-all;">http://localhost/visionartinfotech/03082026/dashboard/auth/reset_password.php?token=55d14e6e0e512b19e9a051833efccf2c72d5f9e3b8ee6895fa008715e19fe502</a>
+                            </p>
+                            <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 25px 0;">
+                            <p style="font-size: 12px; color: #94a3b8; margin-bottom: 0;">
+                                If you did not request a password reset, you can safely ignore this email. Your password will remain unchanged.
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+            </body>
+            </html>
+--------------------------------------------------------------------------------
+[2026-08-23 17:39:11] TO: acctuse9@gmail.com | SUBJECT: Password Reset Request - Vision Code B
+
+            <!DOCTYPE html>
+            <html>
+            <head>
+                <meta charset="UTF-8">
+                <title>Password Reset Request</title>
+            </head>
+            <body style="font-family: Arial, sans-serif; background-color: #f4f6f9; margin: 0; padding: 20px; color: #333333;">
+                <table width="100%" border="0" cellspacing="0" cellpadding="0" style="max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+                    <tr style="background-color: #2b5aed; color: #ffffff;">
+                        <td style="padding: 24px 30px; text-align: center;">
+                            <h1 style="margin: 0; font-size: 24px; font-weight: bold;">Vision Code B Command Center</h1>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 30px;">
+                            <h2 style="margin-top: 0; font-size: 20px; color: #1e293b;">Password Reset Request</h2>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                We received a request to reset the password for your account associated with <strong>acctuse9@gmail.com</strong>.
+                            </p>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                Click the button below to choose a new password. This link will expire in <strong>60 minutes</strong>.
+                            </p>
+                            <div style="text-align: center; margin: 30px 0;">
+                                <a href="http://localhost/visionartinfotech/03082026/dashboard/auth/reset_password.php?token=95d36aba547c3e3a3dc7d8621e2e528b16693c289f2fde6c4701bcaa24f14dcd" style="background-color: #2b5aed; color: #ffffff; padding: 12px 28px; text-decoration: none; font-size: 16px; font-weight: bold; border-radius: 6px; display: inline-block;">Reset Password</a>
+                            </div>
+                            <p style="font-size: 13px; line-height: 1.5; color: #64748b;">
+                                If the button above does not work, copy and paste this URL into your browser:<br>
+                                <a href="http://localhost/visionartinfotech/03082026/dashboard/auth/reset_password.php?token=95d36aba547c3e3a3dc7d8621e2e528b16693c289f2fde6c4701bcaa24f14dcd" style="color: #2b5aed; word-break: break-all;">http://localhost/visionartinfotech/03082026/dashboard/auth/reset_password.php?token=95d36aba547c3e3a3dc7d8621e2e528b16693c289f2fde6c4701bcaa24f14dcd</a>
+                            </p>
+                            <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 25px 0;">
+                            <p style="font-size: 12px; color: #94a3b8; margin-bottom: 0;">
+                                If you did not request a password reset, you can safely ignore this email. Your password will remain unchanged.
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+            </body>
+            </html>
+--------------------------------------------------------------------------------
+[2026-08-23 17:39:15] TO: acctuse9@gmail.com | SUBJECT: Password Reset Request - Vision Code B
+
+            <!DOCTYPE html>
+            <html>
+            <head>
+                <meta charset="UTF-8">
+                <title>Password Reset Request</title>
+            </head>
+            <body style="font-family: Arial, sans-serif; background-color: #f4f6f9; margin: 0; padding: 20px; color: #333333;">
+                <table width="100%" border="0" cellspacing="0" cellpadding="0" style="max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+                    <tr style="background-color: #2b5aed; color: #ffffff;">
+                        <td style="padding: 24px 30px; text-align: center;">
+                            <h1 style="margin: 0; font-size: 24px; font-weight: bold;">Vision Code B Command Center</h1>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 30px;">
+                            <h2 style="margin-top: 0; font-size: 20px; color: #1e293b;">Password Reset Request</h2>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                We received a request to reset the password for your account associated with <strong>acctuse9@gmail.com</strong>.
+                            </p>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                Click the button below to choose a new password. This link will expire in <strong>60 minutes</strong>.
+                            </p>
+                            <div style="text-align: center; margin: 30px 0;">
+                                <a href="http://localhost/visionartinfotech/03082026/dashboard/auth/reset_password.php?token=2f6c1adf3c3f5753fba17f1df3b56c413f57d04b9b1788ad1cfe9dd783565cd7" style="background-color: #2b5aed; color: #ffffff; padding: 12px 28px; text-decoration: none; font-size: 16px; font-weight: bold; border-radius: 6px; display: inline-block;">Reset Password</a>
+                            </div>
+                            <p style="font-size: 13px; line-height: 1.5; color: #64748b;">
+                                If the button above does not work, copy and paste this URL into your browser:<br>
+                                <a href="http://localhost/visionartinfotech/03082026/dashboard/auth/reset_password.php?token=2f6c1adf3c3f5753fba17f1df3b56c413f57d04b9b1788ad1cfe9dd783565cd7" style="color: #2b5aed; word-break: break-all;">http://localhost/visionartinfotech/03082026/dashboard/auth/reset_password.php?token=2f6c1adf3c3f5753fba17f1df3b56c413f57d04b9b1788ad1cfe9dd783565cd7</a>
+                            </p>
+                            <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 25px 0;">
+                            <p style="font-size: 12px; color: #94a3b8; margin-bottom: 0;">
+                                If you did not request a password reset, you can safely ignore this email. Your password will remain unchanged.
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+            </body>
+            </html>
+--------------------------------------------------------------------------------
+[2026-08-23 17:40:10] TO: acctuse9@gmail.com | SUBJECT: Password Reset Request - Vision Code B
+
+            <!DOCTYPE html>
+            <html>
+            <head>
+                <meta charset="UTF-8">
+                <title>Password Reset Request</title>
+            </head>
+            <body style="font-family: Arial, sans-serif; background-color: #f4f6f9; margin: 0; padding: 20px; color: #333333;">
+                <table width="100%" border="0" cellspacing="0" cellpadding="0" style="max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+                    <tr style="background-color: #2b5aed; color: #ffffff;">
+                        <td style="padding: 24px 30px; text-align: center;">
+                            <h1 style="margin: 0; font-size: 24px; font-weight: bold;">Vision Code B Command Center</h1>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 30px;">
+                            <h2 style="margin-top: 0; font-size: 20px; color: #1e293b;">Password Reset Request</h2>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                We received a request to reset the password for your account associated with <strong>acctuse9@gmail.com</strong>.
+                            </p>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                Click the button below to choose a new password. This link will expire in <strong>60 minutes</strong>.
+                            </p>
+                            <div style="text-align: center; margin: 30px 0;">
+                                <a href="http://localhost/visionartinfotech/03082026/dashboard/auth/reset_password.php?token=455de3e7ecc1b30cfebad5c3dccb79bc693da804c1630045be0c69284d200548" style="background-color: #2b5aed; color: #ffffff; padding: 12px 28px; text-decoration: none; font-size: 16px; font-weight: bold; border-radius: 6px; display: inline-block;">Reset Password</a>
+                            </div>
+                            <p style="font-size: 13px; line-height: 1.5; color: #64748b;">
+                                If the button above does not work, copy and paste this URL into your browser:<br>
+                                <a href="http://localhost/visionartinfotech/03082026/dashboard/auth/reset_password.php?token=455de3e7ecc1b30cfebad5c3dccb79bc693da804c1630045be0c69284d200548" style="color: #2b5aed; word-break: break-all;">http://localhost/visionartinfotech/03082026/dashboard/auth/reset_password.php?token=455de3e7ecc1b30cfebad5c3dccb79bc693da804c1630045be0c69284d200548</a>
+                            </p>
+                            <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 25px 0;">
+                            <p style="font-size: 12px; color: #94a3b8; margin-bottom: 0;">
+                                If you did not request a password reset, you can safely ignore this email. Your password will remain unchanged.
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+            </body>
+            </html>
+--------------------------------------------------------------------------------
+[2026-08-23 17:47:21] TO: acctuse9@gmail.com | SUBJECT: Password Reset Request - Vision Code B
+
+            <!DOCTYPE html>
+            <html>
+            <head>
+                <meta charset="UTF-8">
+                <title>Password Reset Request</title>
+            </head>
+            <body style="font-family: Arial, sans-serif; background-color: #f4f6f9; margin: 0; padding: 20px; color: #333333;">
+                <table width="100%" border="0" cellspacing="0" cellpadding="0" style="max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+                    <tr style="background-color: #2b5aed; color: #ffffff;">
+                        <td style="padding: 24px 30px; text-align: center;">
+                            <h1 style="margin: 0; font-size: 24px; font-weight: bold;">Vision Code B Command Center</h1>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 30px;">
+                            <h2 style="margin-top: 0; font-size: 20px; color: #1e293b;">Password Reset Request</h2>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                We received a request to reset the password for your account associated with <strong>acctuse9@gmail.com</strong>.
+                            </p>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                Click the button below to choose a new password. This link will expire in <strong>60 minutes</strong>.
+                            </p>
+                            <div style="text-align: center; margin: 30px 0;">
+                                <a href="http://localhost/visionartinfotech/03082026/dashboard/auth/reset_password.php?token=34697640d8b72f2c92bcbbcf025d41b61ef258055265b81ae22dbb477bc179f1" style="background-color: #2b5aed; color: #ffffff; padding: 12px 28px; text-decoration: none; font-size: 16px; font-weight: bold; border-radius: 6px; display: inline-block;">Reset Password</a>
+                            </div>
+                            <p style="font-size: 13px; line-height: 1.5; color: #64748b;">
+                                If the button above does not work, copy and paste this URL into your browser:<br>
+                                <a href="http://localhost/visionartinfotech/03082026/dashboard/auth/reset_password.php?token=34697640d8b72f2c92bcbbcf025d41b61ef258055265b81ae22dbb477bc179f1" style="color: #2b5aed; word-break: break-all;">http://localhost/visionartinfotech/03082026/dashboard/auth/reset_password.php?token=34697640d8b72f2c92bcbbcf025d41b61ef258055265b81ae22dbb477bc179f1</a>
+                            </p>
+                            <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 25px 0;">
+                            <p style="font-size: 12px; color: #94a3b8; margin-bottom: 0;">
+                                If you did not request a password reset, you can safely ignore this email. Your password will remain unchanged.
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+            </body>
+            </html>
+--------------------------------------------------------------------------------
+[2026-08-26 10:01:21] TO: acctuse9@gmail.com | SUBJECT: Welcome to Vision Code B — Set Up Your Workspace Password
+
+            <!DOCTYPE html>
+            <html>
+            <head><meta charset="UTF-8"><title>Set Up Your Password</title></head>
+            <body style="font-family: Arial, sans-serif; background-color: #f4f6f9; margin: 0; padding: 20px; color: #333333;">
+                <table width="100%" border="0" cellspacing="0" cellpadding="0" style="max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+                    <tr style="background-color: #2b5aed; color: #ffffff;">
+                        <td style="padding: 24px 30px; text-align: center;">
+                            <h1 style="margin: 0; font-size: 24px; font-weight: bold;">Vision Code B Workspace</h1>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 30px;">
+                            <h2 style="margin-top: 0; font-size: 20px; color: #1e293b;">Welcome, Bm shipping!</h2>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                An account has been created for your workspace on <strong>https://rbfitness.in/new-site/</strong>.
+                            </p>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                Click the button below to set up your password and access your social media dashboard:
+                            </p>
+                            <div style="text-align: center; margin: 30px 0;">
+                                <a href="https://rbfitness.in/new-site/social-dashboard/auth/reset_password.php?token=12b89126c722656b7c8ba6aba4525695521e96b5536ac847c7a9e5738bbd1a84" style="display: inline-block; padding: 12px 28px; background-color: #2b5aed; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: bold; font-size: 15px;">Set Up Your Password</a>
+                            </div>
+                            <p style="font-size: 13px; line-height: 1.5; color: #64748b;">
+                                If the button above does not work, copy and paste this URL into your browser:<br>
+                                <a href="https://rbfitness.in/new-site/social-dashboard/auth/reset_password.php?token=12b89126c722656b7c8ba6aba4525695521e96b5536ac847c7a9e5738bbd1a84" style="color: #2b5aed; word-break: break-all;">https://rbfitness.in/new-site/social-dashboard/auth/reset_password.php?token=12b89126c722656b7c8ba6aba4525695521e96b5536ac847c7a9e5738bbd1a84</a>
+                            </p>
+                            <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 25px 0;">
+                            <p style="font-size: 12px; color: #94a3b8; margin-bottom: 0;">
+                                This link will expire in 24 hours. If you did not request this account, please contact support.
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+            </body>
+            </html>
+--------------------------------------------------------------------------------
+[2026-08-26 10:02:18] TO: ft.visionartinfotech@gmail.com | SUBJECT: Welcome to Vision Code B — Set Up Your Workspace Password
+
+            <!DOCTYPE html>
+            <html>
+            <head><meta charset="UTF-8"><title>Set Up Your Password</title></head>
+            <body style="font-family: Arial, sans-serif; background-color: #f4f6f9; margin: 0; padding: 20px; color: #333333;">
+                <table width="100%" border="0" cellspacing="0" cellpadding="0" style="max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+                    <tr style="background-color: #2b5aed; color: #ffffff;">
+                        <td style="padding: 24px 30px; text-align: center;">
+                            <h1 style="margin: 0; font-size: 24px; font-weight: bold;">Vision Code B Workspace</h1>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 30px;">
+                            <h2 style="margin-top: 0; font-size: 20px; color: #1e293b;">Welcome, Vision Art!</h2>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                An account has been created for your workspace on <strong>https://corporatedesign.in/</strong>.
+                            </p>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                Click the button below to set up your password and access your social media dashboard:
+                            </p>
+                            <div style="text-align: center; margin: 30px 0;">
+                                <a href="https://corporatedesign.in/dashboard/auth/reset_password.php?token=577d0d71e880986ba606b37abad43b55b42437fcc1f4ed9ad7481a41dc4cbe8e" style="display: inline-block; padding: 12px 28px; background-color: #2b5aed; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: bold; font-size: 15px;">Set Up Your Password</a>
+                            </div>
+                            <p style="font-size: 13px; line-height: 1.5; color: #64748b;">
+                                If the button above does not work, copy and paste this URL into your browser:<br>
+                                <a href="https://corporatedesign.in/dashboard/auth/reset_password.php?token=577d0d71e880986ba606b37abad43b55b42437fcc1f4ed9ad7481a41dc4cbe8e" style="color: #2b5aed; word-break: break-all;">https://corporatedesign.in/dashboard/auth/reset_password.php?token=577d0d71e880986ba606b37abad43b55b42437fcc1f4ed9ad7481a41dc4cbe8e</a>
+                            </p>
+                            <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 25px 0;">
+                            <p style="font-size: 12px; color: #94a3b8; margin-bottom: 0;">
+                                This link will expire in 24 hours. If you did not request this account, please contact support.
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+            </body>
+            </html>
+--------------------------------------------------------------------------------
+[2026-08-26 10:40:57] TO: f.18thakur@gmail.com | SUBJECT: Welcome to Vision Code B — Set Up Your Workspace Password
+
+            <!DOCTYPE html>
+            <html>
+            <head><meta charset="UTF-8"><title>Set Up Your Password</title></head>
+            <body style="font-family: Arial, sans-serif; background-color: #f4f6f9; margin: 0; padding: 20px; color: #333333;">
+                <table width="100%" border="0" cellspacing="0" cellpadding="0" style="max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+                    <tr style="background-color: #2b5aed; color: #ffffff;">
+                        <td style="padding: 24px 30px; text-align: center;">
+                            <h1 style="margin: 0; font-size: 24px; font-weight: bold;">Vision Code B Workspace</h1>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 30px;">
+                            <h2 style="margin-top: 0; font-size: 20px; color: #1e293b;">Welcome, Shiv Shakti!</h2>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                An account has been created for your workspace on <strong>https://shivshaktifabricators.in/</strong>.
+                            </p>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                Click the button below to set up your password and access your social media dashboard:
+                            </p>
+                            <div style="text-align: center; margin: 30px 0;">
+                                <a href="https://shivshaktifabricators.in/dashboard/auth/reset_password.php?token=2c900b7eae392994217ff7cda4fb0713875f981f3eb1b9caab056b1702468ca7" style="display: inline-block; padding: 12px 28px; background-color: #2b5aed; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: bold; font-size: 15px;">Set Up Your Password</a>
+                            </div>
+                            <p style="font-size: 13px; line-height: 1.5; color: #64748b;">
+                                If the button above does not work, copy and paste this URL into your browser:<br>
+                                <a href="https://shivshaktifabricators.in/dashboard/auth/reset_password.php?token=2c900b7eae392994217ff7cda4fb0713875f981f3eb1b9caab056b1702468ca7" style="color: #2b5aed; word-break: break-all;">https://shivshaktifabricators.in/dashboard/auth/reset_password.php?token=2c900b7eae392994217ff7cda4fb0713875f981f3eb1b9caab056b1702468ca7</a>
+                            </p>
+                            <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 25px 0;">
+                            <p style="font-size: 12px; color: #94a3b8; margin-bottom: 0;">
+                                This link will expire in 24 hours. If you did not request this account, please contact support.
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+            </body>
+            </html>
+--------------------------------------------------------------------------------
+[2026-08-26 12:37:04] TO: acctuse9@gmail.com | SUBJECT: Set Up Your Vision Code B Workspace Password
+
+            <!DOCTYPE html>
+            <html>
+            <head><meta charset="UTF-8"><title>Set Up Your Password</title></head>
+            <body style="font-family: Arial, sans-serif; background-color: #f4f6f9; margin: 0; padding: 20px; color: #333333;">
+                <table width="100%" border="0" cellspacing="0" cellpadding="0" style="max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+                    <tr style="background-color: #2b5aed; color: #ffffff;">
+                        <td style="padding: 24px 30px; text-align: center;">
+                            <h1 style="margin: 0; font-size: 24px; font-weight: bold;">Vision Code B Workspace</h1>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 30px;">
+                            <h2 style="margin-top: 0; font-size: 20px; color: #1e293b;">Hello, Bm shipping!</h2>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                Click the button below to set up or update your workspace account password:
+                            </p>
+                            <div style="text-align: center; margin: 30px 0;">
+                                <a href="https://rbfitness.in/new-site/social-dashboard/auth/reset_password.php?token=42a2cb67842086a584055391123bab405398aa2acd038e3cf241cbca7f51941b" style="display: inline-block; padding: 12px 28px; background-color: #2b5aed; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: bold; font-size: 15px;">Set Up Your Password</a>
+                            </div>
+                            <p style="font-size: 13px; line-height: 1.5; color: #64748b;">
+                                If the button above does not work, copy and paste this URL into your browser:<br>
+                                <a href="https://rbfitness.in/new-site/social-dashboard/auth/reset_password.php?token=42a2cb67842086a584055391123bab405398aa2acd038e3cf241cbca7f51941b" style="color: #2b5aed; word-break: break-all;">https://rbfitness.in/new-site/social-dashboard/auth/reset_password.php?token=42a2cb67842086a584055391123bab405398aa2acd038e3cf241cbca7f51941b</a>
+                            </p>
+                            <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 25px 0;">
+                            <p style="font-size: 12px; color: #94a3b8; margin-bottom: 0;">
+                                This link will expire in 24 hours.
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+            </body>
+            </html>
+--------------------------------------------------------------------------------
+[2026-08-26 12:38:49] TO: acctuse9@gmail.com | SUBJECT: Set Up Your Vision Code B Workspace Password
+
+            <!DOCTYPE html>
+            <html>
+            <head><meta charset="UTF-8"><title>Set Up Your Password</title></head>
+            <body style="font-family: Arial, sans-serif; background-color: #f4f6f9; margin: 0; padding: 20px; color: #333333;">
+                <table width="100%" border="0" cellspacing="0" cellpadding="0" style="max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+                    <tr style="background-color: #2b5aed; color: #ffffff;">
+                        <td style="padding: 24px 30px; text-align: center;">
+                            <h1 style="margin: 0; font-size: 24px; font-weight: bold;">Vision Code B Workspace</h1>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 30px;">
+                            <h2 style="margin-top: 0; font-size: 20px; color: #1e293b;">Hello, Bm shipping!</h2>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                Click the button below to set up or update your workspace account password:
+                            </p>
+                            <div style="text-align: center; margin: 30px 0;">
+                                <a href="https://rbfitness.in/new-site/social-dashboard/auth/reset_password.php?token=87f75e93715ffd4fb74d3c8f8d1189c26c06221c2aaf45c55e627744a2231ab8" style="display: inline-block; padding: 12px 28px; background-color: #2b5aed; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: bold; font-size: 15px;">Set Up Your Password</a>
+                            </div>
+                            <p style="font-size: 13px; line-height: 1.5; color: #64748b;">
+                                If the button above does not work, copy and paste this URL into your browser:<br>
+                                <a href="https://rbfitness.in/new-site/social-dashboard/auth/reset_password.php?token=87f75e93715ffd4fb74d3c8f8d1189c26c06221c2aaf45c55e627744a2231ab8" style="color: #2b5aed; word-break: break-all;">https://rbfitness.in/new-site/social-dashboard/auth/reset_password.php?token=87f75e93715ffd4fb74d3c8f8d1189c26c06221c2aaf45c55e627744a2231ab8</a>
+                            </p>
+                            <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 25px 0;">
+                            <p style="font-size: 12px; color: #94a3b8; margin-bottom: 0;">
+                                This link will expire in 24 hours.
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+            </body>
+            </html>
+--------------------------------------------------------------------------------
+[2026-08-26 15:13:56] TO: vision.art.infotech@gmail.com | SUBJECT: Welcome to Vision Code B — Set Up Your Workspace Password
+
+            <!DOCTYPE html>
+            <html>
+            <head><meta charset="UTF-8"><title>Set Up Your Password</title></head>
+            <body style="font-family: Arial, sans-serif; background-color: #f4f6f9; margin: 0; padding: 20px; color: #333333;">
+                <table width="100%" border="0" cellspacing="0" cellpadding="0" style="max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+                    <tr style="background-color: #2b5aed; color: #ffffff;">
+                        <td style="padding: 24px 30px; text-align: center;">
+                            <h1 style="margin: 0; font-size: 24px; font-weight: bold;">Vision Code B Workspace</h1>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 30px;">
+                            <h2 style="margin-top: 0; font-size: 20px; color: #1e293b;">Welcome, Vision Art Infotech!</h2>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                An account has been created for your workspace on <strong>https://visionartinfotech.com/</strong>.
+                            </p>
+                            <p style="font-size: 15px; line-height: 1.6; color: #475569;">
+                                Click the button below to set up your password and access your social media dashboard:
+                            </p>
+                            <div style="text-align: center; margin: 30px 0;">
+                                <a href="https://visionartinfotech.com/vision-dashboard/auth/reset_password.php?token=8e4c0fe7e171c7efebdc2c7b2db8977ff3149650fee13c09486dfefad30d9421" style="display: inline-block; padding: 12px 28px; background-color: #2b5aed; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: bold; font-size: 15px;">Set Up Your Password</a>
+                            </div>
+                            <p style="font-size: 13px; line-height: 1.5; color: #64748b;">
+                                If the button above does not work, copy and paste this URL into your browser:<br>
+                                <a href="https://visionartinfotech.com/vision-dashboard/auth/reset_password.php?token=8e4c0fe7e171c7efebdc2c7b2db8977ff3149650fee13c09486dfefad30d9421" style="color: #2b5aed; word-break: break-all;">https://visionartinfotech.com/vision-dashboard/auth/reset_password.php?token=8e4c0fe7e171c7efebdc2c7b2db8977ff3149650fee13c09486dfefad30d9421</a>
+                            </p>
+                            <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 25px 0;">
+                            <p style="font-size: 12px; color: #94a3b8; margin-bottom: 0;">
+                                This link will expire in 24 hours. If you did not request this account, please contact support.
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+            </body>
+            </html>
+--------------------------------------------------------------------------------
